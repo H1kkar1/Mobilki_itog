@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#BB86FC</color> <!-- Светлее для темной темы -->
+    <color name="teal_200">#03DAC5</color>
+
+    <!-- Цвета фона и текста для ТЕМНОЙ темы -->
+    <color name="app_background">#121212</color> <!-- Почти черный -->
+    <color name="card_background">#1E1E1E</color> <!-- Темно-серый -->
+    <color name="text_primary">#E0E0E0</color> <!-- Светло-серый -->
+    <color name="text_secondary">#A0A0A0</color>
+</resources>
